@@ -4,7 +4,6 @@ Reviewed on 20 November 2026. The following references were used to review end d
 
 Confirmed, signed future extensions are included in the final end date where documented. Unexercised options are not automatically included. Existing contract start dates for these four clubs were retained, so the start/end pair must not be interpreted as a verified original signing duration.
 
-The 405 contracts at the other clubs use the project scenario **1 July 2026 – 30 June 2029**, as requested by the project owner. These dates are assumptions, not researched contract disclosures. Salary and other financial values were not changed by this date update.
 
 The table below retains Turkish notes describing source-specific details.
 
