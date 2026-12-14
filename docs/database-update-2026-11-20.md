@@ -18,7 +18,6 @@ The snapshot was exported from `FutbolKadroFinansDB` using SSMS with **Schema an
 ## Changes compared with the original export
 
 - 495 existing contract rows have at least one date change: 405 start-date fields and 314 end-date fields changed, with overlap between those groups.
-- All 405 contract records belonging to clubs outside the four major clubs use the owner-selected project scenario 2026-07-01 through 2029-06-30.
 - The 112 major-club end dates match the prepared source-referenced list. See `contract-sources.md` for references and limits.
 - Three transfer source-club IDs and six club-name spelling variants were corrected.
 - The Fenerbahçe technical director name is Emre Belözoğlu. The annual salary remains 500000.00; the technical staff contract dates were retained.
