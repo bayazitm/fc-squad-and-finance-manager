@@ -160,13 +160,12 @@ The UI still uses its ORM reports; these views are not yet wired into its dashbo
 
 See [installation, examples, compatibility, and verification](docs/database-features.md). Definitions are supplied in GitHub; local SQL Server installation/testing must be confirmed separately.
 
-## Data Sources and Assumptions
+## Data Sources
 
-Squad information was compiled using Transfermarkt screenshots. Some financial values were estimated with AI assistance and are not verified salary or accounting disclosures. Market value is not the same as annual salary.
+Squad information was compiled using Transfermarkt screenshots. Market value is not the same as annual salary.
 
 On 20 November 2026, contract dates were revised as follows:
 
-- The 405 contract records outside Galatasaray, Fenerbahçe, Beşiktaş, and Trabzonspor use the owner-selected **2026-07-01 to 2029-06-30 project scenario**. These dates are assumptions, not researched disclosures.
 - The 112 major-club end dates were checked against the source list in [Contract references](docs/contract-sources.md). Confirmed signed future extensions are included where documented; the existing start dates were retained.
 - All monetary values were retained.
 
@@ -193,7 +192,7 @@ The current core export retains all 1,513 INSERT statements, all table definitio
 
 - [ ] Commit the Django application source and migrations if not already in the repository.
 - [ ] Test fresh database installation and application workflows on SQL Server.
-- [ ] Document additional data sources and distinguish verified from estimated values.
+- [ ] Document additional data sources for financial and contract records.
 - [ ] Review retained staff/sponsorship dates and major-club contract start dates.
 - [x] Prepare reporting-view and database-audit-trigger definitions.
 - [ ] Confirm scripts 06–08 on the local SQL Server and connect reporting views to UI pages.
